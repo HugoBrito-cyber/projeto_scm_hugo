@@ -1,0 +1,3 @@
+Projeto de Gerenciamento de Configuração
+Aluno: Hugo Brito
+Alteração realizada para atividade da faculdade.
